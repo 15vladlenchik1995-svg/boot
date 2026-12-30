@@ -9,7 +9,6 @@ public class SearchResult {
         this.id = id;
         this.name = name;
         this.contentType = contentType;
-
     }
 
     public String getId() {
