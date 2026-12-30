@@ -1,11 +1,13 @@
 package org.skypro.skyshop.model.product;
 
+import java.util.UUID;
+
 public class DiscountedProduct extends Product{
     private final int basePrice;
     private final int discount;
 
-    public DiscountedProduct (String name,int basePrice,int discount){
-        super(name);
+    public DiscountedProduct (String name,int basePrice,int discount,UUID id){
+        super(name,id);
         if(basePrice <= 0){
             throw new IllegalArgumentException("Базовая цена должна быть положительной");
         }
